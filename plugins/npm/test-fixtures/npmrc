@@ -1,0 +1,4 @@
+registry=https://registry.npmjs.org/
+//registry.npmjs.org/:_authToken=npm_E5xVf7VuJ31b0lBmlEXAMPLE
+//npm.pkg.github.com/:_authToken=npm_ghp9qjvNTcx2nfEXAMPLE
+//registry.yarnpkg.com/:_authToken=${NPM_TOKEN}
